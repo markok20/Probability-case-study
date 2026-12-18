@@ -16,17 +16,17 @@ A small case study of Kiekko-Espoo (home vs. away, 2026) is included.
 ## Files
 
 - `nhl_analysis.ipynb` - NHL analysis (download, attendance labels, Beta-Binomial model, plots, robustness checks)
-  
+
 - `espoo_analysis.ipynb` - Kiekko-Espoo home vs. away case study
-- 
-- `kiekkoespoo_2026.xlsx` - 33 regular-season games, 1.9.-14.12.2026, copied from https://kiekko-espoo.fi/ottelut-ja-liput/
   
+- `kiekkoespoo_2026.xlsx` - 33 regular-season games, 1.9.-14.12.2026, copied from https://kiekko-espoo.fi/ottelut-ja-liput/
+
 - `writeup.pdf` - 2-page report
 
 ## Data
 
 - NHL regular-season results 2018-19 to 2022-23 from Hockey-Reference (hockey-reference.com/leagues/NHL_YEAR_games.html), downloaded once in December 2026. Not redistributed here; the notebook downloads it again.
-- 
+  
 - Kiekko-Espoo results: see above.
 
 ## Model
